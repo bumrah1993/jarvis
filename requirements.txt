@@ -1,0 +1,25 @@
+# J.A.R.V.I.S Requirements
+# Install with: pip install -r requirements.txt
+
+# ── Core (Required) ──────────────────────────────────────────
+# No external packages strictly required for basic text mode!
+# The Anthropic API is called via Python's built-in urllib.
+
+# ── Recommended (Enhanced UI) ────────────────────────────────
+rich>=13.0.0              # Beautiful terminal UI (highly recommended)
+
+# ── Voice Input ──────────────────────────────────────────────
+SpeechRecognition>=3.10.0  # Microphone → text
+pyaudio>=0.2.14            # Microphone access (required by SpeechRecognition)
+# On macOS:   brew install portaudio && pip install pyaudio
+# On Ubuntu:  sudo apt install portaudio19-dev && pip install pyaudio
+# On Windows: pip install pyaudio (usually works directly)
+
+# ── Text-to-Speech (pick one) ────────────────────────────────
+pyttsx3>=2.90              # Offline TTS — works on all platforms (recommended)
+# gTTS>=2.3.2              # Online TTS via Google (requires internet)
+# On Linux, also install: sudo apt install espeak
+# On macOS, 'say' command is built-in (no install needed)
+
+# ── Optional extras ──────────────────────────────────────────
+# colorama>=0.4.6          # Windows color support (auto-installed with rich)
